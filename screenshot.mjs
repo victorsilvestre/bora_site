@@ -24,7 +24,7 @@ const nextNum = maxNum + 1;
 (async () => {
     try {
         const browser = await puppeteer.launch({
-            userDataDir: 'C:/Users/Victor Silvestre/.cache/puppeteer/'
+            channel: 'chrome'
         });
         const page = await browser.newPage();
         await page.setViewport({ width: 1440, height: 900 });
