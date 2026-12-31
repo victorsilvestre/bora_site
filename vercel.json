@@ -5,6 +5,7 @@
   "outputDirectory": "src",
   "redirects": [
     { "source": "/src", "destination": "/", "permanent": false },
+    { "source": "/src/", "destination": "/", "permanent": false },
     { "source": "/src/:path*", "destination": "/:path*", "permanent": false }
   ]
 }
